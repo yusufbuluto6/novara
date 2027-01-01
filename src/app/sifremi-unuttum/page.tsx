@@ -17,7 +17,7 @@ export default function ResetPage() {
             arayüz olarak sunulur.
           </p>
         </div>
-        <p className="text-xs text-slate-600">NOVARA — İlk sürüm demo arayüzü</p>
+        <p className="text-xs text-slate-600">NOVARA — Güvenli hesap desteği</p>
       </section>
       <section className="mx-auto flex w-full max-w-md items-center py-10 lg:px-12">
         <div className="w-full">

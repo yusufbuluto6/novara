@@ -19,7 +19,7 @@ export default function RegisterPage() {
             çalışma alanına taşıyın.
           </p>
         </div>
-        <p className="text-xs text-slate-600">NOVARA — İlk sürüm demo arayüzü</p>
+        <p className="text-xs text-slate-600">NOVARA — Güvenli kullanıcı kaydı</p>
       </section>
       <section className="mx-auto flex w-full max-w-md items-center py-10 lg:px-12">
         <div className="w-full">
@@ -29,7 +29,7 @@ export default function RegisterPage() {
             NOVARA&apos;ya başlayın.
           </h1>
           <p className="mt-3 text-sm leading-6 text-slate-400">
-            Hesap oluşturma ekranı görsel demo olarak hazırlanmıştır.
+            Supabase Auth ile güvenli hesap oluşturun.
           </p>
           <Suspense fallback={<AuthForm mode="register" />}>
             <RegisterForm />

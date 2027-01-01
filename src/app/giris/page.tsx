@@ -16,7 +16,7 @@ export default function LoginPage() {
             Müşteri, finans, proje ve ekip bilgilerinizi tek düzen içinde yönetin.
           </p>
         </div>
-        <p className="text-xs text-slate-600">NOVARA — İlk sürüm demo arayüzü</p>
+        <p className="text-xs text-slate-600">NOVARA — Güvenli kullanıcı oturumu</p>
       </section>
       <section className="mx-auto flex w-full max-w-md items-center py-10 lg:px-12">
         <div className="w-full">
